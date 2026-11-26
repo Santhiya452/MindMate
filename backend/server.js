@@ -17,6 +17,9 @@ app.use('/api/auth', authRoutes);
 const chatRoutes = require('./routes/chatroutes');
 app.use('/api/chat', chatRoutes);
 
+const tellMeAboutYourselfRoutes = require('./routes/tellMeAboutYourself');
+app.use('/api/tellmeaboutyourself', tellMeAboutYourselfRoutes);
+
 app.get('/', (req, res) => {
   res.send('MindMate API is running! 🧠');
 });
